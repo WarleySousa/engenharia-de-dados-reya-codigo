@@ -1,0 +1,9 @@
+ clientes_no_relatorio 
+-----------------------
+                   109
+(1 linha)
+
+ clientes_no_relatorio 
+-----------------------
+                   200
+(1 linha)

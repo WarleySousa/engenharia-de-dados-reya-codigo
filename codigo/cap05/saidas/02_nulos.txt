@@ -1,0 +1,8 @@
+ id_cliente |      nome       | uf 
+------------+-----------------+----
+         27 | Natália Esteves | SP
+         63 | Cecília Moraes  | MG
+        161 | Sônia Moraes    | PE
+        179 | Rafael Dias     | RJ
+        198 | Danilo Nogueira | SP
+(5 linhas)

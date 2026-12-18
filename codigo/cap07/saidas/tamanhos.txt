@@ -1,0 +1,5 @@
+clientes      csv   14359 bytes   parquet  10328 bytes
+produtos      csv    1473 bytes   parquet   4601 bytes
+pedidos       csv   67254 bytes   parquet  37264 bytes
+itens_pedido  csv   80985 bytes   parquet  27316 bytes
+pandas 3.1.1, pyarrow 26.0.1

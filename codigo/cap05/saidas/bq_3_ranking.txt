@@ -1,0 +1,14 @@
++-------------+---------------+----------+
+|  categoria  |     nome      | unidades |
++-------------+---------------+----------+
+| Casa        | Almofada      |      190 |
+| Casa        | Espelho       |      187 |
+| Cozinha     | Cafeteira     |      192 |
+| Cozinha     | Jogo de copos |      168 |
+| Eletrônicos | Teclado       |      201 |
+| Eletrônicos | Roteador      |      191 |
+| Escritório  | Cadeira       |      203 |
+| Escritório  | Quadro branco |      202 |
+| Lazer       | Barraca       |      194 |
+| Lazer       | Quebra-cabeça |      176 |
++-------------+---------------+----------+

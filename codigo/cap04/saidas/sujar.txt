@@ -1,0 +1,5 @@
+duplicadas: 40
+datas_convertidas: 120
+emails_ajustados: 60
+precos_convertidos: 200
+cidades_preenchidas: 122

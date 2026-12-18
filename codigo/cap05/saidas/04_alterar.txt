@@ -1,0 +1,4 @@
+ id_produto |  nome  | preco 
+------------+--------+-------
+         51 | Abajur | 79.90
+(1 linha)

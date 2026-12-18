@@ -1,0 +1,8 @@
+ mes |    cidade     |  total   
+-----+---------------+----------
+   1 | Florianópolis | 20162.34
+   3 | Florianópolis | 11473.58
+   4 | Curitiba      | 13773.70
+   5 | Curitiba      |  3114.84
+   6 | Curitiba      |  1465.22
+(5 linhas)

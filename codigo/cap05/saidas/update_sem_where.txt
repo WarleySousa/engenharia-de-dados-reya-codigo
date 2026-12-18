@@ -1,0 +1,11 @@
+BEGIN
+UPDATE 50
+ROLLBACK
+BEGIN
+ id_produto |   nome    | preco  
+------------+-----------+--------
+          1 | Luminária | 410.29
+(1 linha)
+
+UPDATE 1
+ROLLBACK

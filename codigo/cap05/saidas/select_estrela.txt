@@ -1,0 +1,13 @@
+ id_cliente |      nome      |            email            |     cidade     | uf | criado_em  
+------------+----------------+-----------------------------+----------------+----+------------
+          1 | Danilo Almeida | danilo.almeida1@example.com | Goiânia        | GO | 2025-05-21
+          2 | Heitor Dias    | heitor.dias2@example.com    | Belo Horizonte | MG | 2025-02-22
+          3 | Tiago Barbosa  | tiago.barbosa3@example.com  | Recife         | PE | 2025-08-05
+(3 linhas)
+
+ id_cliente |      nome      | uf 
+------------+----------------+----
+          1 | Danilo Almeida | GO
+          2 | Heitor Dias    | MG
+          3 | Tiago Barbosa  | PE
+(3 linhas)

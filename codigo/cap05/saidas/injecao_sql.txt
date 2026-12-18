@@ -1,0 +1,9 @@
+ clientes_expostos 
+-------------------
+               200
+(1 linha)
+
+ clientes_expostos 
+-------------------
+                 0
+(1 linha)

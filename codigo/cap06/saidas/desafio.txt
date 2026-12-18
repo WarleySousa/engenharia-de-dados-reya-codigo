@@ -1,0 +1,4 @@
+ id_cliente | versoes 
+------------+---------
+         79 |       2
+(1 linha)

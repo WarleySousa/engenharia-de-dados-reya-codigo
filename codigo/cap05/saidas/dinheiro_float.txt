@@ -1,0 +1,4 @@
+ com_float | com_numeric 
+-----------+-------------
+ f         | t
+(1 linha)

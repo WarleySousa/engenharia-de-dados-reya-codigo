@@ -1,0 +1,6 @@
+         motivo          | linhas 
+-------------------------+--------
+ cliente ausente         |      5
+ preço inválido          |      2
+ quantidade não positiva |      3
+(3 linhas)

@@ -1,0 +1,6 @@
+  status   | pedidos 
+-----------+---------
+ pago      |    1708
+ cancelado |     154
+ pendente  |     138
+(3 linhas)

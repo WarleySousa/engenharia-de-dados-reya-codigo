@@ -1,0 +1,8 @@
+  categoria  | total_vendido 
+-------------+---------------
+ Escritório  |    1253403.63
+ Lazer       |    1097508.33
+ Casa        |    1069885.21
+ Eletrônicos |     977125.68
+ Cozinha     |     865490.70
+(5 linhas)

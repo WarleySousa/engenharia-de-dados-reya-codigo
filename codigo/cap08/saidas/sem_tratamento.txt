@@ -1,0 +1,2 @@
+O programa quebrou com um erro que não diz a causa real: KeyError('value')
+O que a API tinha respondido, na verdade: 500 (erro do servidor)

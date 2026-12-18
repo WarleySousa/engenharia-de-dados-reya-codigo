@@ -1,0 +1,4 @@
+ linhas | emails_diferentes 
+--------+-------------------
+   4997 |               190
+(1 linha)

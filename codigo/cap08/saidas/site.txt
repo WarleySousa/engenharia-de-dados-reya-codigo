@@ -1,0 +1,8 @@
+produtos coletados: 50
+sem preço: 1
+     nome  preco
+Luminária 381.57
+ Almofada 769.89
+  Cortina 171.92
+produtos comparados: 49
+concorrente mais barato em: 29

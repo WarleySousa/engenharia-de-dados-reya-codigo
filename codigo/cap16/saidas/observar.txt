@@ -1,0 +1,4 @@
+duas horas depois do último pedido:
+  sem alertas
+três dias depois, sem carga nova:
+  ATRASO: o pedido mais novo é de 30/06 23:03

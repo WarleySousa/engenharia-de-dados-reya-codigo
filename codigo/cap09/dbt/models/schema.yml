@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: vendas
+    description: Vendas válidas, sem repetição, com tipos corretos.
+    columns:
+      - name: id_pedido
+        data_tests:
+          - not_null
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['pago', 'cancelado', 'pendente']
+      - name: id_produto
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('produtos')
+                field: id_produto
+  - name: produtos
+    columns:
+      - name: id_produto
+        data_tests:
+          - unique
+          - not_null
+  - name: vendas_mensais
+    description: Vendas pagas por mês, para o painel.
+    columns:
+      - name: mes
+        data_tests:
+          - unique
+          - not_null

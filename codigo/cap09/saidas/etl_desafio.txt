@@ -1,0 +1,4 @@
+ na_quarentena | na_staging | percentual 
+---------------+------------+------------
+            10 |       5047 |       0.20
+(1 linha)

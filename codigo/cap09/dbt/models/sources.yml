@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    description: Os arquivos como chegaram, tudo texto. Nunca é alterada.
+    tables:
+      - name: vendas_sujas
+      - name: vendas_novas
+      - name: produtos

@@ -1,0 +1,4 @@
+ERRO:  função month(timestamp without time zone) não existe
+LINHA 1: SELECT MONTH(data_pedido) AS mes, COUNT(*) AS pedidos
+                ^
+DETALHE:  There is no function of that name.

@@ -1,0 +1,8 @@
++--------+----------------+---------+
+| camada |     coluna     |  tipo   |
++--------+----------------+---------+
+| bronze | preco_unitario | STRING  |
+| bronze | quantidade     | STRING  |
+| silver | preco_unitario | NUMERIC |
+| silver | quantidade     | INT64   |
++--------+----------------+---------+

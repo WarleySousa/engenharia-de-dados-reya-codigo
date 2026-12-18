@@ -1,0 +1,2 @@
+SELECT *               :  199880 bytes
+SELECT id_pedido       :   39976 bytes

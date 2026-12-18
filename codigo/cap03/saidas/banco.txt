@@ -1,0 +1,8 @@
+              List of tables
+ Schema |     Name     | Type  |  Owner   
+--------+--------------+-------+----------
+ public | clientes     | table | postgres
+ public | itens_pedido | table | postgres
+ public | pedidos      | table | postgres
+ public | produtos     | table | postgres
+(4 rows)

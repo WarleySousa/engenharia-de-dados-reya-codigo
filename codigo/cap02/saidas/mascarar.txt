@@ -1,0 +1,7 @@
+{'linhas': 5, 'nomes_trocados': 5, 'emails_trocados': 5}
+id_cliente,nome,email,cidade,uf,criado_em
+1,Pessoa 1,pessoa1@example.com,Goiânia,GO,2025-05-21
+2,Pessoa 2,pessoa2@example.com,Belo Horizonte,MG,2025-02-22
+3,Pessoa 3,pessoa3@example.com,Recife,PE,2025-08-05
+4,Pessoa 4,pessoa4@example.com,Campinas,SP,2025-04-22
+5,Pessoa 5,pessoa5@example.com,Recife,PE,2025-01-14

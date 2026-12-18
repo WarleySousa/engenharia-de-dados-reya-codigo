@@ -1,0 +1,5 @@
+  ~ update in-place (current -> planned)
+  # google_bigquery_dataset.alertas will be updated in-place
+  ~ resource "google_bigquery_dataset" "alertas" {
+Plan: 0 to add, 1 to change, 0 to destroy.
+Apply complete! Resources: 0 added, 1 changed, 0 destroyed.

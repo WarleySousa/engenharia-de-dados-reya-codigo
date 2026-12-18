@@ -1,0 +1,1 @@
+{'clientes': 200, 'produtos': 50, 'pedidos': 2000, 'itens_pedido': 4997}

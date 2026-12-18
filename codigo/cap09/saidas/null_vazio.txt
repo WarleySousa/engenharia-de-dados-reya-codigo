@@ -1,0 +1,4 @@
+ achadas_assim_errado | achadas_assim_certo 
+----------------------+---------------------
+                    0 |                   5
+(1 linha)

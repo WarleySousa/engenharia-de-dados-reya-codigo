@@ -1,0 +1,4 @@
+status
+cancelado     154
+pago         1708
+pendente      138

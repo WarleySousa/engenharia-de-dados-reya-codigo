@@ -1,0 +1,2 @@
+codigo/cap03/evite/sem_parar.sh: line 3: cd: /pasta/que/nao/existe: No such file or directory
+continuei, e estou apagando arquivos em: Livro

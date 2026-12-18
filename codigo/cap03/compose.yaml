@@ -1,0 +1,17 @@
+services:
+  banco:
+    image: postgres:19
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina a senha no arquivo .env}
+      POSTGRES_DB: loja_aurora
+    ports:
+      - "127.0.0.1:5440:5432"
+    volumes:
+      - dados_banco:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "loja_aurora"]
+      interval: 2s
+      retries: 30
+
+volumes:
+  dados_banco:

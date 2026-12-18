@@ -1,0 +1,5 @@
+coletar        ok
+carregar_stg   falhou: falha simulada de rede (1 de 5)
+carregar_stg   falhou: falha simulada de rede (2 de 5)
+carregar_stg   falhou: falha simulada de rede (3 de 5)
+fluxo: falhou

@@ -1,0 +1,5 @@
+ERRO:  divisão por zero
+ linhas_depois_da_falha 
+------------------------
+                      6
+(1 linha)

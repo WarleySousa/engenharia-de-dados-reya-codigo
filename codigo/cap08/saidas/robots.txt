@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /concorrente/privado/
+
+/concorrente/            pode coletar? True
+/concorrente/privado/    pode coletar? False

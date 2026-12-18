@@ -1,0 +1,8 @@
+      nome       | total_pago 
+-----------------+------------
+ Natália Almeida |   49989.68
+ Fábio Teixeira  |   44335.11
+ Yuri Falcão     |   44261.28
+ Fábio Queiroz   |   43151.82
+ Cecília Moraes  |   41390.84
+(5 linhas)

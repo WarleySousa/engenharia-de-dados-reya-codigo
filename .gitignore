@@ -1,0 +1,12 @@
+dados/
+*.env
+__pycache__/
+ferramentas/
+dist/
+codigo/cap09/dbt/logs/
+codigo/cap09/dbt/target/
+codigo/cap11/saida/
+codigo/cap12/saida/
+codigo/cap12/ivy/
+codigo/cap13/infra/terraform.tfstate*
+codigo/cap13/infra/.terraform/

@@ -1,0 +1,2 @@
+vendas antes:  4997
+vendas depois: 4875

@@ -1,0 +1,3 @@
+gerado eixo_cortado.png
+gerado eixo_zero.png
+gerado media_diaria.png

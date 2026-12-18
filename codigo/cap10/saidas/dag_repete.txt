@@ -1,0 +1,7 @@
+coletar        ok
+carregar_stg   falhou: falha simulada de rede (1 de 2)
+carregar_stg   falhou: falha simulada de rede (2 de 2)
+carregar_stg   ok
+transformar_dw ok
+conferir       ok
+fluxo: sucesso

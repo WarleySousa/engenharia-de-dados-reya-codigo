@@ -1,0 +1,13 @@
+                        QUERY PLAN                        
+----------------------------------------------------------
+ Seq Scan on pedidos  (cost=0.00..39.00 rows=11 width=21)
+   Filter: (id_cliente = 10)
+(2 linhas)
+
+                                    QUERY PLAN                                     
+-----------------------------------------------------------------------------------
+ Bitmap Heap Scan on pedidos  (cost=4.36..18.36 rows=11 width=21)
+   Recheck Cond: (id_cliente = 10)
+   ->  Bitmap Index Scan on idx_pedidos_cliente  (cost=0.00..4.36 rows=11 width=0)
+         Index Cond: (id_cliente = 10)
+(4 linhas)

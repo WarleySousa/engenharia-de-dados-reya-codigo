@@ -1,0 +1,9 @@
+ total_duplicado 
+-----------------
+        99979.36
+(1 linha)
+
+ total_correto 
+---------------
+      49989.68
+(1 linha)

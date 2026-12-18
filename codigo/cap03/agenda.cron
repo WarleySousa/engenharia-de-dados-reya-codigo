@@ -1,0 +1,2 @@
+# minuto hora dia-do-mes mes dia-da-semana comando
+0 6 * * * cd "$HOME/loja" && bash codigo/cap03/rotina.sh >> rotina.log 2>&1

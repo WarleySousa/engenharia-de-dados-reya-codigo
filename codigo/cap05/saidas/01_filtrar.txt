@@ -1,0 +1,6 @@
+     nome      | preco  
+---------------+--------
+ Chaleira      |  31.58
+ Cafeteira     | 105.38
+ Jogo de copos | 153.33
+(3 linhas)

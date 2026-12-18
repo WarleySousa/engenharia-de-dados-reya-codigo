@@ -1,0 +1,31 @@
+# Copie para .github/workflows/ci.yml no seu repositório
+name: testar e publicar
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read                  # o fluxo só pode ler o código
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: bash codigo/cap13/verificar.sh
+  publicar:
+    needs: testar                 # só roda se os testes passaram
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: bash codigo/cap13/verificar.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: loja-aurora
+          path: dist/

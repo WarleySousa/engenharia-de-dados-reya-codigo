@@ -1,0 +1,5 @@
+coletar        ok
+carregar_stg   ok
+transformar_dw ok
+conferir       ok
+fluxo: sucesso

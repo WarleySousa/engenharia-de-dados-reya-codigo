@@ -1,0 +1,26 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: conferencia
+spec:
+  schedule: "0 7 * * *"              # todo dia às 7h
+  jobTemplate:
+    spec:
+      backoffLimit: 1                # uma nova tentativa (o padrão são 6)
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: conferir
+              image: postgres:19     # já está no computador; usamos o shell e o awk dela
+              imagePullPolicy: Never
+              command: ["bash", "/dados/conferir.sh"]
+              env:
+                - name: ESPERADO
+                  value: "4513155.41"
+              volumeMounts:
+                - { name: loja, mountPath: /dados }
+          volumes:
+            - name: loja
+              configMap:
+                name: loja

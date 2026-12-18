@@ -1,0 +1,1 @@
+ERRO: Total size of serialized results of 3 tasks (7.1 MiB) is bigger than spark.driver.maxResultSize (5.0 MiB)

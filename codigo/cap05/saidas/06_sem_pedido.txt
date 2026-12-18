@@ -1,0 +1,13 @@
+ id_cliente |       nome        
+------------+-------------------
+         47 | Sônia Teixeira
+         55 | Gabriela Teixeira
+         67 | Danilo Barbosa
+         71 | Danilo Dias
+         72 | Tiago Lima
+         88 | Yuri Barbosa
+         91 | Cecília Gonçalves
+        125 | João Sampaio
+        153 | Yuri Sampaio
+        180 | Rafael Almeida
+(10 linhas)

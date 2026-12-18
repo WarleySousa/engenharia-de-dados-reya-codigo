@@ -1,0 +1,8 @@
+ALTO pedido 3020 cliente 21 valor 9000
+ALTO pedido 3095 cliente 96 valor 9000
+ALTO pedido 3170 cliente 21 valor 9000
+RAJADA cliente 901 a partir de 09:00 com 4 pedidos
+RAJADA cliente 902 a partir de 10:00 com 4 pedidos
+ALTOS 3
+RAJADAS 2
+DESCARTADOS_POR_ATRASO 0

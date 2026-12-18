@@ -1,0 +1,14 @@
+ Succeeded model gold.vendas_mensais (table)
+ Succeeded model silver.produtos (table)
+ Succeeded model silver.quarentena (table)
+ Succeeded model silver.vendas (table)
+ Succeeded model silver.vendas_classificadas (view)
+    Passed test  accepted_values_vendas_status__pago__cancelado__pendente
+    Passed test  chave_unica_da_venda
+    Passed test  not_null_produtos_id_produto
+    Passed test  not_null_vendas_id_pedido
+    Passed test  not_null_vendas_mensais_mes
+    Passed test  relationships_vendas_id_produto__id_produto__ref_produtos_
+    Passed test  total_pago_confere
+    Passed test  unique_produtos_id_produto
+    Passed test  unique_vendas_mensais_mes

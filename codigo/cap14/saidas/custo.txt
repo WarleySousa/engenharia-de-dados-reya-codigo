@@ -1,0 +1,7 @@
+todas           199880 bytes
+uma_coluna       39976 bytes
+
+Simulação: cada consulta lê 50 GiB
+   10 consultas no mês: US$ 0.00
+  100 consultas no mês: US$ 24.27
+ 1000 consultas no mês: US$ 298.93

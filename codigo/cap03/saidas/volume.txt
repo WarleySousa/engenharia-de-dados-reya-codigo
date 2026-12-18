@@ -1,0 +1,2 @@
+tabelas depois de down:    1
+tabelas depois de down -v: 0

@@ -1,0 +1,26 @@
+services:
+  banco:
+    image: postgres:19
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina a senha no arquivo .env}
+      POSTGRES_DB: loja_aurora
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "loja_aurora"]
+      interval: 2s
+      retries: 30
+
+  airflow:
+    image: apache/airflow:3.4.1
+    depends_on:
+      banco:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      AIRFLOW_CONN_LOJA_PG: postgresql://postgres:${POSTGRES_PASSWORD}@banco:5432/loja_aurora
+      FALHAS_SIMULADAS: ${FALHAS_SIMULADAS:-0}
+    volumes:
+      - ./dags:/opt/airflow/dags:ro
+      - ./sql:/opt/airflow/estrutura:ro
+      - ../cap09/etl:/opt/airflow/sql:ro
+      - ../../dados:/dados:ro

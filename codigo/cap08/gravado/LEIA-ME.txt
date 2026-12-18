@@ -1,0 +1,2 @@
+# Resposta gravada em 15/12/2026 da API PTAX do Banco Central (dados abertos, licença ODbL).
+# URL: .../CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-11-2026'&$format=json

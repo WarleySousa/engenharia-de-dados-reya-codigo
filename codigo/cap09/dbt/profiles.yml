@@ -1,0 +1,11 @@
+# O projeto vem de uma variável de ambiente: nada de projeto, senha ou chave no arquivo.
+loja_aurora:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      database: "{{ env_var('BQ_PROJETO') }}"
+      schema: dbt_loja
+      location: US
+      threads: 4

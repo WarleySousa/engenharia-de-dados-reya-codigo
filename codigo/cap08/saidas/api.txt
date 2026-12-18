@@ -1,0 +1,4 @@
+tentativa 1 falhou: a API falhou (código 503); nova tentativa em 0.2s
+tentativa 2 falhou: a API falhou (código 503); nova tentativa em 0.4s
+compra: 5.7401  venda: 5.7407
+hora da cotação: 2026-12-11 13:09:20
