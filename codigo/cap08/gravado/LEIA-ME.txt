@@ -1,2 +1,8 @@
 # Resposta gravada em 15/12/2026 da API PTAX do Banco Central (dados abertos, licença ODbL).
 # URL: .../CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-11-2026'&$format=json
+
+# Atribuicao: dados de cotacao do dolar (PTAX) do Banco Central do Brasil, publicados como dados abertos
+# em https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios
+# Licenca: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+# O arquivo ptax_12-11-2026.json e uma copia de uma resposta da API, sem alteracao, gravada em 15/12/2026.
+# Quem publicar uma base derivada desses dados deve indicar a fonte e a licenca e oferecer a base derivada sob a ODbL.
