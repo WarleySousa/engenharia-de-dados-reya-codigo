@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Sobe o Kafka, envia os pedidos, roda os alertas e desmonta tudo. No Ubuntu: bash codigo/cap12/roteiro.sh
+# Sobe o Kafka, envia os pedidos, roda os alertas e desmonta tudo.
+# No Ubuntu: bash codigo/cap12/roteiro.sh
 cd "$(dirname "$0")"
 SPARK=aurora-spark:4.3.0
 PACOTE=org.apache.spark:spark-sql-kafka-0-10_2.13:4.3.0

@@ -11,4 +11,5 @@ with Servidor([]) as servidor:
     venda = Decimal(str(coletar_api(f"{servidor.url}/api/ptax")[0]["cotacaoVenda"]))
 
 em_dolar = (Decimal(produto["preco"]) / venda).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
-print(f"{produto['nome']}: R$ {produto['preco']} equivale a US$ {em_dolar} (cotação de venda {venda})")
+print(f"{produto['nome']}: R$ {produto['preco']} equivale a US$ {em_dolar} "
+      f"(cotação de venda {venda})")

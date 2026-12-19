@@ -20,7 +20,8 @@ INSERT INTO dim_data
 SELECT to_char(d, 'YYYYMMDD')::int, d::date,
        EXTRACT(year FROM d)::int, EXTRACT(month FROM d)::int,
        (ARRAY['janeiro','fevereiro','março','abril','maio','junho',
-              'julho','agosto','setembro','outubro','novembro','dezembro'])[EXTRACT(month FROM d)::int],
+              'julho','agosto','setembro','outubro','novembro','dezembro']
+      )[EXTRACT(month FROM d)::int],
        EXTRACT(quarter FROM d)::int, EXTRACT(isodow FROM d)::int,
        EXTRACT(isodow FROM d) >= 6
 FROM generate_series(DATE '2026-01-01', DATE '2026-06-30', INTERVAL '1 day') AS d;

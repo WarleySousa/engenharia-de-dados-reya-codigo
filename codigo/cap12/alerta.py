@@ -39,7 +39,8 @@ rajadas = gravar(
 for linha in spark.read.parquet("/saida/altos").orderBy("id_pedido").collect():
     print(f"ALTO pedido {linha.id_pedido} cliente {linha.id_cliente} valor {linha.valor}")
 for linha in spark.read.parquet("/saida/rajadas").orderBy("inicio").collect():
-    print(f"RAJADA cliente {linha.id_cliente} a partir de {linha.inicio:%H:%M} com {linha.pedidos} pedidos")
+    print(f"RAJADA cliente {linha.id_cliente} a partir de {linha.inicio:%H:%M} "
+          f"com {linha.pedidos} pedidos")
 descartados = sum(op.numRowsDroppedByWatermark
                   for progresso in rajadas.recentProgress for op in progresso.stateOperators)
 print("ALTOS", spark.read.parquet("/saida/altos").count())

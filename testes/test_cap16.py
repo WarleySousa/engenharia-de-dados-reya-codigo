@@ -76,6 +76,12 @@ class Pseudonimos(Base):
         self.assertNotEqual(a, self.rodar(chave=self.CHAVE + "x", destino="c.csv"))
         self.assertEqual(len({l["pseudonimo"] for l in a}), 200)
 
+    def test_o_codigo_guarda_128_bits_do_resultado(self):
+        from codigo.cap16.pseudonimizar import codigo_de
+        codigo = codigo_de("ana@exemplo.com", self.CHAVE)
+        self.assertEqual(len(codigo), 32)          # 32 caracteres hexadecimais = 128 bits
+        int(codigo, 16)
+
     def test_recusa_chave_ausente_ou_curta(self):
         for chave in (None, "", "curta"):
             with self.assertRaises(ValueError):

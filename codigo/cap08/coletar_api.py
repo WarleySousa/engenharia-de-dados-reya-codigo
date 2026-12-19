@@ -27,6 +27,7 @@ def coletar_api(url: str, tentativas: int = 3, espera: float = 1.0, timeout: flo
                 raise ColetaFalhou(f"a API recusou o pedido (código {resposta.status_code})")
             ultimo = f"a API falhou (código {resposta.status_code})"
         if numero < tentativas:
-            avisar(f"tentativa {numero} falhou: {ultimo}; nova tentativa em {espera * 2 ** (numero - 1):g}s")
-            time.sleep(espera * 2 ** (numero - 1))
+            pausa = espera * 2 ** (numero - 1)
+            avisar(f"tentativa {numero} falhou: {ultimo}; nova tentativa em {pausa:g}s")
+            time.sleep(pausa)
     raise ColetaFalhou(f"desistimos depois de {tentativas} tentativas: {ultimo}")

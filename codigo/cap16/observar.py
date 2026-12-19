@@ -43,7 +43,8 @@ if __name__ == "__main__":
     from codigo.comum.gerar_dados import gerar
 
     gerar(RAIZ / "dados")
-    ultimo = max(datetime.fromisoformat(p["data_pedido"]) for p in _ler(RAIZ / "dados" / "pedidos.csv"))
+    ultimo = max(datetime.fromisoformat(p["data_pedido"])
+                 for p in _ler(RAIZ / "dados" / "pedidos.csv"))
     for titulo, agora in (("duas horas depois do último pedido", ultimo + timedelta(hours=2)),
                           ("três dias depois, sem carga nova", ultimo + timedelta(days=3))):
         print(titulo + ":")

@@ -29,7 +29,8 @@ def custo_no_mes(bytes_por_consulta: int, consultas: int) -> Decimal:
 def medir(projeto: str) -> dict:
     medidas = {}
     for nome, sql in CONSULTAS.items():
-        saida = _bq(projeto, "query", "--use_legacy_sql=false", "--dry_run", "--format=json", entrada=sql)
+        saida = _bq(projeto, "query", "--use_legacy_sql=false", "--dry_run", "--format=json",
+                    entrada=sql)
         inicio = saida.index("{")
         medidas[nome] = int(json.loads(saida[inicio:])["statistics"]["totalBytesProcessed"])
     return medidas

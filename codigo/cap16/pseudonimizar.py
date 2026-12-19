@@ -14,7 +14,7 @@ RAIZ = Path(__file__).resolve().parents[2]
 
 
 def codigo_de(valor: str, chave: str) -> str:
-    return hmac.new(chave.encode("utf-8"), valor.encode("utf-8"), hashlib.sha256).hexdigest()[:16]
+    return hmac.new(chave.encode("utf-8"), valor.encode("utf-8"), hashlib.sha256).hexdigest()[:32]
 
 
 def pseudonimizar(origem: Path, destino: Path, chave: str) -> int:
@@ -32,7 +32,8 @@ def pseudonimizar(origem: Path, destino: Path, chave: str) -> int:
 
 if __name__ == "__main__":
     try:
-        quantos = pseudonimizar(RAIZ / "dados" / "clientes.csv", RAIZ / "dados" / "clientes_pseudonimos.csv",
+        quantos = pseudonimizar(RAIZ / "dados" / "clientes.csv",
+                                RAIZ / "dados" / "clientes_pseudonimos.csv",
                                 os.environ.get("CHAVE_PSEUDONIMO"))
     except ValueError as erro:
         sys.exit(f"ERRO: {erro}")
