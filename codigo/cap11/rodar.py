@@ -1,7 +1,7 @@
-"""Executa os programas do capítulo 11 no contêiner oficial do Spark.
+"""Executa os programas do capítulo 11 no contêiner do Spark montado pelo livro (codigo/cap11/spark).
 
 Uso (na pasta Livro, no Windows):  python -m codigo.cap11.rodar
-Precisa do Docker no WSL e das imagens do Spark e do PostgreSQL.
+Precisa do Docker no WSL e da imagem aurora-spark:4.3.0 (docker build -t aurora-spark:4.3.0 codigo/cap11/spark).
 """
 from pathlib import Path
 
@@ -11,7 +11,7 @@ from codigo.comum.gerar_dados import gerar
 CAP = Path(__file__).resolve().parent
 RAIZ = CAP.parents[1]
 SAIDAS = CAP / "saidas"
-IMAGEM = "spark:4.3.0-scala2.13-java21-python3-ubuntu"
+IMAGEM = "aurora-spark:4.3.0"
 
 
 def spark(programa, base="", conf=()):
@@ -20,7 +20,7 @@ def spark(programa, base="", conf=()):
     dados = "/dados/grande" if base == "grande" else "/dados"
     log = _wsl(f"mkdir -p codigo/cap11/saida && docker run --rm --user \"$(id -u):$(id -g)\" -e HOME=/tmp -v /etc/passwd:/etc/passwd:ro "
                f"-v \"$PWD/codigo/cap11:/app:ro\" -v \"$PWD/codigo/cap11/saida:/saida\" "
-               f"-v \"$PWD/dados:/dados:ro\" {IMAGEM} /opt/spark/bin/spark-submit --master 'local[4]' "
+               f"-v \"$PWD/dados:/dados:ro\" {IMAGEM} spark-submit --master 'local[4]' "
                f"{ajustes} /app/{programa} {dados} /saida/vendas_mensais{base} 2>&1")
     uteis = ("2026-", "TOTAL", "LINHAS_", "PARTICOES", "ERRO:", "Traceback")
     return "\n".join(l for l in log.splitlines() if l.startswith(uteis)) + "\n"

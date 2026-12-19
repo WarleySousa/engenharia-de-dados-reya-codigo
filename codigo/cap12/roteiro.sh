@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Sobe o Kafka, envia os pedidos, roda os alertas e desmonta tudo. No Ubuntu: bash codigo/cap12/roteiro.sh
 cd "$(dirname "$0")"
-SPARK=spark:4.3.0-scala2.13-java21-python3-ubuntu
+SPARK=aurora-spark:4.3.0
 PACOTE=org.apache.spark:spark-sql-kafka-0-10_2.13:4.3.0
 C="docker compose -p loja_rt"
 
@@ -19,7 +19,7 @@ spark() {                        # roda um programa do capítulo no contêiner d
   docker run --rm --network loja_rt_default \
     --user "$(id -u):$(id -g)" -e HOME=/tmp -v /etc/passwd:/etc/passwd:ro \
     -v "$PWD:/app:ro" -v "$PWD/saida:/saida" -v "$PWD/ivy:/tmp/ivy" \
-    $SPARK /opt/spark/bin/spark-submit --master 'local[2]' \
+    $SPARK spark-submit --master 'local[2]' \
     --conf spark.jars.ivy=/tmp/ivy --packages $PACOTE "/app/$1" 2>&1
 }
 
